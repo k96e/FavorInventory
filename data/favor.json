@@ -1,0 +1,2468 @@
+[
+    {
+        "Id": 5000,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "aK",
+            "ap",
+            "Bo",
+            "cP",
+            "fT",
+            "Gv",
+            "gb"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_0",
+        "Name": "波浪猫枕",
+        "Desc": "热门Momo好友联名商品，第7弹！\n今年寝具类商品排行榜名列第三位的，波浪猫型枕头。"
+    },
+    {
+        "Id": 5001,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "aj",
+            "ap",
+            "Be",
+            "BI",
+            "CY",
+            "Eu",
+            "eD",
+            "en",
+            "Gj"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_1",
+        "Name": "佩洛洛健腹滚轮",
+        "Desc": "热门Momo好友联名商品，第9弹！\n今年锻炼类商品排行榜荣获第一位的，佩洛洛样式的健腹滚轮！？"
+    },
+    {
+        "Id": 5002,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "aL",
+            "aQ",
+            "Bw",
+            "dw",
+            "Hr",
+            "HS"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_2",
+        "Name": "A-pod Pro",
+        "Desc": "最近在基沃托斯的学生们之间流行的无线耳机。对零花钱购买来说相当昂贵。价格平均来算相当于打工3个月的工资。"
+    },
+    {
+        "Id": 5003,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "BB",
+            "aq",
+            "Bj",
+            "Bu",
+            "CZ",
+            "eP",
+            "FS",
+            "Gl",
+            "He",
+            "HF",
+            "Hh"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_3",
+        "Name": "禁忌之爱 〜不被允许才更为美好〜",
+        "Desc": "著名恋爱小说作家「恋呀鲤」老师的最新作！\n相爱却无法共结连理，描绘了禁忌之爱的话题作！"
+    },
+    {
+        "Id": 5004,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "BB",
+            "aR",
+            "bA",
+            "BS",
+            "eB",
+            "Fz"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_4",
+        "Name": "游戏杂志「Hit Girls」",
+        "Desc": "你要找的这里都有。从基沃托斯的最新游戏情报，到复古游戏的攻略与游戏周边的发售情报，只要是和游戏有关的一切都记录了的杂志。"
+    },
+    {
+        "Id": 5005,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "Bb",
+            "ar",
+            "BQ",
+            "FG",
+            "GA",
+            "Gk",
+            "GP",
+            "Gp",
+            "go",
+            "HO"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_5",
+        "Name": "樱瑰色唇彩",
+        "Desc": "兼具可爱与鲜艳的唇彩。\n在喜欢打扮的女性们之间掀起了人气风暴，如今已最火爆的商品。"
+    },
+    {
+        "Id": 5006,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "Bb",
+            "aS",
+            "Bz",
+            "Du",
+            "eR"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_6",
+        "Name": "肌肤透明BB霜",
+        "Desc": "奢侈化妆品厂商「莎缪艾菈」推出的超热销商品。让肌肤变得明亮，看上去吹弹可破的BB霜。让自然紧贴肌肤，表现出健康的肤色（？）。"
+    },
+    {
+        "Id": 5007,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "Bb",
+            "as",
+            "BY",
+            "Df",
+            "el",
+            "Gi"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_7",
+        "Name": "军用迷彩粉底3色装",
+        "Desc": "奢侈化妆品厂商「莎缪艾菈」推出的超热销商品。渗入肌肤的舒适感！必要时在任何地方都能进行迷彩！进行只属于你自己的迷彩！"
+    },
+    {
+        "Id": 5008,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "aJ",
+            "ao",
+            "By",
+            "bE",
+            "ce",
+            "EM",
+            "fX",
+            "fY",
+            "fZ",
+            "Gg",
+            "gY",
+            "Hd",
+            "HN"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_8",
+        "Name": "高级饼干套装",
+        "Desc": "柔和的甜味堪称一绝的，薛定谔的高级饼干套装。里面有一定概率放的不是饼干，而是其他的东西。不打开就不能确定里面装的是什么。"
+    },
+    {
+        "Id": 5009,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "BB",
+            "aT",
+            "bB",
+            "De",
+            "DL",
+            "ek",
+            "Hi"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_9",
+        "Name": "《枪 可爱 青春》",
+        "Desc": "枪与可爱，然后是青春。\n回归了基沃托斯大众文化起点的本年度畅销作。"
+    },
+    {
+        "Id": 5010,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "al",
+            "at",
+            "ba",
+            "bG",
+            "dZ",
+            "gf",
+            "gi"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_10",
+        "Name": "天文望远镜",
+        "Desc": "由基沃托斯天文协会认定为标准仪器的天文望远镜。"
+    },
+    {
+        "Id": 5011,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "aL",
+            "aR",
+            "BW",
+            "cG",
+            "Gb",
+            "HL",
+            "Hl"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_11",
+        "Name": "Game Girl Color复刻版",
+        "Desc": "『再一次，过上有灵魂的生活』\n曾经风靡一世的游戏机，「Game Girl Color」的复刻版！"
+    },
+    {
+        "Id": 5012,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "aJ",
+            "as",
+            "Cz",
+            "Gi"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_12",
+        "Name": "MX-口粮C型甜品风味",
+        "Desc": "热量就是战斗力！"
+    },
+    {
+        "Id": 5013,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "aJ",
+            "aP"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_13",
+        "Name": "抹茶味弹珠汽水",
+        "Desc": "独特风味让人欲罢不能的抹茶味碳酸饮料。\n清爽的感觉，湿润的感觉。"
+    },
+    {
+        "Id": 5014,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "aK",
+            "aU",
+            "bD",
+            "Bv"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_14",
+        "Name": "果冻抱枕",
+        "Desc": "那个「水果果冻」系列的主人公终于商品化了！\n相同颜色的果冻互相融合的行为也如实再现！"
+    },
+    {
+        "Id": 5015,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "BB",
+            "au",
+            "bd",
+            "Bu",
+            "fC"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_15",
+        "Name": "跳跃侦探兔 〜雾气缭绕温泉中的滑落〜",
+        "Desc": "那竖直的纯白兔耳，绝不会让案件的声音逃走！跳跃侦探兔系列，第3弹！\n这次的舞台是温泉！"
+    },
+    {
+        "Id": 5016,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "aj",
+            "aR",
+            "BJ",
+            "Ei",
+            "Gh",
+            "gp"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_16",
+        "Name": "O-Fit",
+        "Desc": "「像打游戏一样愉快地运动吧！」\n利用O-Fit，在家也能享受的运动游戏。\n锻炼肌肉或是减肥，哪个都能交给它！"
+    },
+    {
+        "Id": 5017,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "ak",
+            "aV",
+            "Bf",
+            "cb",
+            "ci",
+            "cl",
+            "Ds",
+            "eQ",
+            "eq",
+            "FH",
+            "Gi"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_17",
+        "Name": "藏宝图",
+        "Desc": "去找吧！这世上的一切就在那里！\n据说标明了基沃托斯三大宝藏所在处的地图。多地有售。"
+    },
+    {
+        "Id": 5018,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "al",
+            "av",
+            "BH",
+            "BN",
+            "cf",
+            "gZ"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_18",
+        "Name": "Cosplay用晕圈眼睛",
+        "Desc": "只要戴上了它，天才博士——\n……也许就是你。如此的一副眼镜。\n※注意：戴上了也并不能提高智商。"
+    },
+    {
+        "Id": 5019,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "ak",
+            "aW",
+            "BF",
+            "BV",
+            "cA",
+            "Ev",
+            "fB",
+            "fg"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_19",
+        "Name": "世界上最没用的机关盒",
+        "Desc": "没有用……但是可爱！完全没有用！但只要可爱就够了！进入了在特别的日子作为礼物送出的推荐玩具top5，成为话题。"
+    },
+    {
+        "Id": 5020,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "al",
+            "aw",
+            "BR",
+            "Bs",
+            "Cy",
+            "cg",
+            "co",
+            "Dd",
+            "Di",
+            "DK",
+            "GO",
+            "Gv",
+            "GW"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_20",
+        "Name": "绑有蝴蝶结的熊娃娃",
+        "Desc": "普通但让人觉得可爱的熊娃娃。\n在喜欢可爱物品的学生当中是相当有名厂商的产品。"
+    },
+    {
+        "Id": 5021,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "aM",
+            "aX",
+            "Br",
+            "fB"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_21",
+        "Name": "预售电影双人票",
+        "Desc": "「我这刚好有张多的票，要一起去看吗？」\n在任何电影院都能使用的双人票。对方不是恋人也可以。"
+    },
+    {
+        "Id": 5022,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "al",
+            "ax",
+            "bc",
+            "gg",
+            "Hq",
+            "HR"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_22",
+        "Name": "30色颜料套装",
+        "Desc": "含30种色彩，专业人士也给予肯定的颜料套装。\n买下这套颜料，描绘一个新世界吧！"
+    },
+    {
+        "Id": 5023,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "BB",
+            "aY",
+            "cL",
+            "eT",
+            "Gm",
+            "gc",
+            "Hf",
+            "HG"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_23",
+        "Name": "古典诗集",
+        "Desc": "充满古风感的古典诗集。\n给你带来「いとあはれ」（日语古语，其意之一为深受感动）的感觉。"
+    },
+    {
+        "Id": 5024,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "am",
+            "ay",
+            "BK",
+            "Dj",
+            "eg",
+            "Gc",
+            "Gs",
+            "GT",
+            "gF"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_24",
+        "Name": "可爱餐具套装",
+        "Desc": "印有可爱吉祥物角色的餐具套装。\n在每年基沃托斯餐具类销售排行榜都杀入前10的历战猛将。"
+    },
+    {
+        "Id": 5025,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "al",
+            "aZ",
+            "BP",
+            "BX",
+            "Ec",
+            "eB"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_25",
+        "Name": "智力开发魔方",
+        "Desc": "「解开它你就是真正的千年人！」\n千年科学学园公认的高手向魔方。"
+    },
+    {
+        "Id": 5026,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "aJ",
+            "az",
+            "BT",
+            "cH",
+            "ER",
+            "fX",
+            "fY",
+            "fZ",
+            "Hd"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_26",
+        "Name": "大型蛋糕",
+        "Desc": "光是看着就很可能吃饱了的大型蛋糕\n热量标签大概贴在背面吧……"
+    },
+    {
+        "Id": 5027,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "aM",
+            "az",
+            "BL",
+            "cM",
+            "fh",
+            "HA"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_27",
+        "Name": "高级自助餐招待券",
+        "Desc": "能在基沃托斯顶尖主厨们工作的餐厅享用高级自助餐的招待券。\n买的话相当昂贵。"
+    },
+    {
+        "Id": 5028,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "aN",
+            "av",
+            "DD"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_28",
+        "Name": "食虫植物花盆",
+        "Desc": "有特殊爱好的人们都会去买的食虫植物花盆。\n捕食昆虫的样子意外的可爱/不可爱。"
+    },
+    {
+        "Id": 5029,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "ak",
+            "av",
+            "BO",
+            "cn",
+            "fg",
+            "Gd"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_29",
+        "Name": "感觉很高级的欲望之坛",
+        "Desc": "第一眼看就知道很高级的镀金坛。\n请注意，卡片不能减价。"
+    },
+    {
+        "Id": 5030,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "ak",
+            "aQ",
+            "ck",
+            "Ew",
+            "eh",
+            "ff"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_30",
+        "Name": "发条八音盒",
+        "Desc": "充满了古香感的高级发条式八音盒。\n在收藏家之间是有名的绝品。"
+    },
+    {
+        "Id": 5031,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "an",
+            "BA",
+            "BE",
+            "bf",
+            "cF",
+            "cK",
+            "DF",
+            "DT",
+            "EM",
+            "eg",
+            "em",
+            "Gt",
+            "gl",
+            "gM",
+            "Hg",
+            "HH"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_31",
+        "Name": "刺绣手帕",
+        "Desc": "通过刺绣装饰过的手帕。朴素的刺绣散发出纤细的美感。"
+    },
+    {
+        "Id": 5032,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "BB",
+            "Ba",
+            "DJ",
+            "ei",
+            "FE"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_32",
+        "Name": "百科全书",
+        "Desc": "从绑牛奶面包袋口的「那个」，到放进便当里样子像草一样的「那个」。\n你想知道的都在这里。"
+    },
+    {
+        "Id": 5033,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "aO",
+            "Ba",
+            "bF",
+            "cj",
+            "DU",
+            "EP",
+            "fC",
+            "Gr",
+            "GS",
+            "Gu",
+            "GV",
+            "gk"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_33",
+        "Name": "营养补充剂",
+        "Desc": "只要喝上一份力量就会喷涌而出！\n送给重要的人也正好的健康食品。"
+    },
+    {
+        "Id": 5034,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SR",
+        "Quality": 3,
+        "Tags": [
+            "K",
+            "DV",
+            "CX",
+            "Cx"
+        ],
+        "ShiftingCraftQuality": 20,
+        "CraftQuality": 20,
+        "ExpValue": 20,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_34",
+        "Name": "夏纹泳圈",
+        "Desc": "夏天！大海！那么就有泳圈！\n对不擅长游泳的人，不，对擅长游泳的人也肯定是必需品。本来为了安全的话再怎么准备也不为过，更何况这新奇的可爱设计，肯定能让穿着泳装的女孩子们看上去更可爱！"
+    },
+    {
+        "Id": 5100,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SSR",
+        "Quality": 4,
+        "Tags": [
+            "K",
+            "Dv",
+            "BC",
+            "aK",
+            "Bf",
+            "de",
+            "Di",
+            "dj",
+            "Ds",
+            "dF",
+            "EI",
+            "Ej",
+            "ek",
+            "eL",
+            "fT",
+            "ft",
+            "Gi",
+            "GJ",
+            "gb",
+            "gC",
+            "gc",
+            "gD",
+            "HN",
+            "Hn"
+        ],
+        "CraftQuality": 50,
+        "ExpValue": 60,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_lv2_0",
+        "Name": "蕾丝枕头",
+        "Desc": "使用豪华原料制成的蕾丝枕头。虽说一眼看上去设计很简单，但正如其名，枕头里承载着少女们的梦想。"
+    },
+    {
+        "Id": 5101,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SSR",
+        "Quality": 4,
+        "Tags": [
+            "K",
+            "Dv",
+            "BC",
+            "BB",
+            "Ez",
+            "eA",
+            "eQ",
+            "eq",
+            "FC",
+            "Fc",
+            "FT",
+            "Ft",
+            "Ge",
+            "GF",
+            "gE",
+            "gH",
+            "HB",
+            "Hb",
+            "Hi",
+            "HJ"
+        ],
+        "CraftQuality": 50,
+        "ExpValue": 60,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_lv2_1",
+        "Name": "混混之街 卷1",
+        "Desc": "因「我们除了情义和胆子以外一无所有！」的台词而出名的话题作，混混之街系列的第1卷。与外表不同，主角意外的很可爱，也因此全系列正好评销售中。"
+    },
+    {
+        "Id": 5102,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SSR",
+        "Quality": 4,
+        "Tags": [
+            "K",
+            "Dv",
+            "BC",
+            "Bb",
+            "Be",
+            "dC",
+            "BF",
+            "dD",
+            "cA",
+            "dd",
+            "cH",
+            "DY",
+            "bD",
+            "dn",
+            "EN",
+            "En",
+            "eP",
+            "ep",
+            "FG",
+            "Fg",
+            "GA",
+            "Ga",
+            "GP",
+            "Gp",
+            "ge",
+            "gh",
+            "HO",
+            "Ho",
+            "Hr",
+            "HS"
+        ],
+        "CraftQuality": 50,
+        "ExpValue": 60,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_lv2_2",
+        "Name": "莎缪艾菈「彼岸」",
+        "Desc": "高级化妆品厂商「莎缪艾菈」发售的最高级香水。\n是以「试一次，让可爱萦绕此身」的广告词而爆火的产品，也是旷世奇才调香师「彼岸」调制的12杰作之一。"
+    },
+    {
+        "Id": 5103,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SSR",
+        "Quality": 4,
+        "Tags": [
+            "K",
+            "Dv",
+            "BC",
+            "ak",
+            "Bf",
+            "de",
+            "Dc",
+            "dq",
+            "cL",
+            "do",
+            "CY",
+            "dc",
+            "cl",
+            "dA",
+            "bb",
+            "da",
+            "Ds",
+            "dF",
+            "EE",
+            "Ef",
+            "Ew",
+            "EX",
+            "eh",
+            "eI",
+            "fE",
+            "fe",
+            "fg",
+            "fH",
+            "Gd",
+            "GE",
+            "ga",
+            "gB",
+            "Hq",
+            "HR"
+        ],
+        "CraftQuality": 50,
+        "ExpValue": 60,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_lv2_3",
+        "Name": "复古蛋形工艺品",
+        "Desc": "在卵形的主体上镶有美丽宝石并精心装饰了几何图案的工艺品。当然，拿去孵也不会蹦出小鸡来。"
+    },
+    {
+        "Id": 5104,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SSR",
+        "Quality": 4,
+        "Tags": [
+            "K",
+            "Dv",
+            "BC",
+            "aJ",
+            "BL",
+            "Dw",
+            "cF",
+            "dH",
+            "BQ",
+            "Dx",
+            "dW",
+            "dX",
+            "Ed",
+            "EF",
+            "EO",
+            "Eo",
+            "ET",
+            "Et",
+            "ER",
+            "Er",
+            "eE",
+            "ee",
+            "FF",
+            "Ff",
+            "fD",
+            "fd",
+            "fh",
+            "fI",
+            "fX",
+            "fx",
+            "fY",
+            "fy",
+            "fZ",
+            "fz",
+            "Gg",
+            "GH",
+            "Gl",
+            "GM",
+            "Gu",
+            "GV",
+            "gl",
+            "gM",
+            "gY",
+            "gy",
+            "Hd",
+            "HE",
+            "HM",
+            "Hm"
+        ],
+        "CraftQuality": 50,
+        "ExpValue": 60,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_lv2_4",
+        "Name": "正宗千层芭菲",
+        "Desc": "在三一的著名甜品店，咖啡厅千层出售的芭菲。在柔软的冰激凌上层层堆叠的点心、糖浆、鲜奶油、水果和谐地融为了一体，果然正宗！"
+    },
+    {
+        "Id": 5105,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SSR",
+        "Quality": 4,
+        "Tags": [
+            "K",
+            "Dv",
+            "BC",
+            "aL",
+            "De",
+            "dK",
+            "BP",
+            "ds",
+            "Bq",
+            "dh",
+            "bA",
+            "dB",
+            "ba",
+            "dR",
+            "DL",
+            "DZ",
+            "dZ",
+            "EB",
+            "eC",
+            "ec",
+            "FH",
+            "Fh",
+            "Fy",
+            "FZ",
+            "Fz",
+            "fA",
+            "ff",
+            "fG",
+            "Gf",
+            "GG",
+            "Gz",
+            "gA",
+            "gf",
+            "gi",
+            "gn",
+            "gO"
+        ],
+        "CraftQuality": 50,
+        "ExpValue": 60,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_lv2_5",
+        "Name": "A～Book Rare",
+        "Desc": "排入了「基沃托斯的学生最想要的电子产品Top3」的著名笔记本电脑。相当高级的产品。好想要！可是真的好贵呀！"
+    },
+    {
+        "Id": 5106,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SSR",
+        "Quality": 4,
+        "Tags": [
+            "K",
+            "Dv",
+            "BC",
+            "an",
+            "Bj",
+            "dp",
+            "Cy",
+            "Dz",
+            "co",
+            "dr",
+            "DF",
+            "dk",
+            "CZ",
+            "dQ",
+            "DK",
+            "dS",
+            "ED",
+            "Ee",
+            "eB",
+            "eb",
+            "eg",
+            "eH",
+            "em",
+            "eN",
+            "eR",
+            "er",
+            "FP",
+            "FR",
+            "GA",
+            "Ga",
+            "Gk",
+            "GL",
+            "GO",
+            "Go",
+            "Gv",
+            "GW",
+            "gg",
+            "gj",
+            "go",
+            "gP",
+            "Hf",
+            "HG",
+            "Hg",
+            "HH",
+            "HK",
+            "Hk"
+        ],
+        "CraftQuality": 50,
+        "ExpValue": 60,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_lv2_6",
+        "Name": "时髦梳子",
+        "Desc": "设计时髦，充满高级感的便携梳子。作为礼物很受欢迎。"
+    },
+    {
+        "Id": 5107,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SSR",
+        "Quality": 4,
+        "Tags": [
+            "K",
+            "Dv",
+            "BC",
+            "aO",
+            "BP",
+            "ds",
+            "BY",
+            "dI",
+            "Cz",
+            "di",
+            "cf",
+            "dm",
+            "cP",
+            "dN",
+            "bc",
+            "df",
+            "bD",
+            "dn",
+            "Eh",
+            "EJ",
+            "EP",
+            "Ep",
+            "ES",
+            "Es",
+            "ei",
+            "eJ",
+            "el",
+            "eM",
+            "FI",
+            "Fi",
+            "fC",
+            "fc",
+            "gk",
+            "gL",
+            "gp",
+            "gQ"
+        ],
+        "CraftQuality": 50,
+        "ExpValue": 60,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_lv2_7",
+        "Name": "营养满满的综合维生素软糖",
+        "Desc": "含有多种维生素的营养软糖。拥有多种水果口味，吃起来别有一番滋味。不过需要注意别吃着吃着罐子空了！"
+    },
+    {
+        "Id": 5108,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SSR",
+        "Quality": 4,
+        "Tags": [
+            "K",
+            "Dv",
+            "BC",
+            "aN",
+            "Bo",
+            "dP",
+            "Ey",
+            "EZ",
+            "Gs",
+            "GT",
+            "He",
+            "HF"
+        ],
+        "CraftQuality": 50,
+        "ExpValue": 60,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_lv2_8",
+        "Name": "最高级枫树盆栽",
+        "Desc": "只要看着就能让内心平静下来的最高级枫树盆栽。树叶如同换季更衣一样随四季流转自在变化，散发着风雅的气息。"
+    },
+    {
+        "Id": 5109,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SSR",
+        "Quality": 4,
+        "Tags": [
+            "K",
+            "Dv",
+            "BC",
+            "am",
+            "cg",
+            "dg",
+            "DD",
+            "dE",
+            "Br",
+            "dM",
+            "BX",
+            "dG",
+            "dz",
+            "Eb",
+            "EA",
+            "EC",
+            "eD",
+            "ed",
+            "eS",
+            "es",
+            "eT",
+            "et",
+            "FS",
+            "Fs",
+            "Gc",
+            "GD",
+            "Gt",
+            "GU",
+            "gF",
+            "gI",
+            "HA",
+            "Ha",
+            "Hh",
+            "HI"
+        ],
+        "CraftQuality": 50,
+        "ExpValue": 60,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_lv2_9",
+        "Name": "针线包",
+        "Desc": "为了应对所有情况而挑选了必要道具的专业针线包。只要有了它无论是衣服破了还是袜子开洞，都不在话下！"
+    },
+    {
+        "Id": 5110,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SSR",
+        "Quality": 4,
+        "Tags": [
+            "K",
+            "Dv",
+            "BC",
+            "aM",
+            "BE",
+            "db",
+            "BR",
+            "dO",
+            "EM",
+            "Em",
+            "Ex",
+            "EY",
+            "fB",
+            "fb"
+        ],
+        "CraftQuality": 50,
+        "ExpValue": 60,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_lv2_10",
+        "Name": "音乐演奏会入场券",
+        "Desc": "在基沃托斯定期举办的演奏会的入场券。从古典乐到最近的流行曲，对不论种类喜欢各种音乐的人来说是最合适的礼物。"
+    },
+    {
+        "Id": 5111,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SSR",
+        "Quality": 4,
+        "Tags": [
+            "K",
+            "Dv",
+            "BC",
+            "aj",
+            "Ei",
+            "EK",
+            "Eu",
+            "EV",
+            "eD",
+            "ed",
+            "en",
+            "eO",
+            "FE",
+            "Fe",
+            "Gh",
+            "GI",
+            "Gr",
+            "GS"
+        ],
+        "CraftQuality": 50,
+        "ExpValue": 60,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_lv2_11",
+        "Name": "一日三次哑铃套装",
+        "Desc": "放有多个各种重量的哑铃的套装商品。一日三次，早中晚周而复始地锻炼，打造出出色的肌肉吧！"
+    },
+    {
+        "Id": 5112,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SSR",
+        "Quality": 4,
+        "Tags": [
+            "K",
+            "Dv",
+            "BC",
+            "al",
+            "BS",
+            "DX",
+            "Bv",
+            "dJ",
+            "cG",
+            "dl",
+            "DJ",
+            "Dy",
+            "BW",
+            "dL",
+            "EQ",
+            "Eq",
+            "Ev",
+            "EW",
+            "eB",
+            "eb",
+            "FD",
+            "Fd",
+            "fD",
+            "fd",
+            "fS",
+            "fs",
+            "Gb",
+            "GC",
+            "Gm",
+            "GN",
+            "gG",
+            "gJ",
+            "gZ",
+            "gz",
+            "HL",
+            "Hl"
+        ],
+        "CraftQuality": 50,
+        "ExpValue": 60,
+        "Craftable": [
+            true,
+            true,
+            true
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_lv2_12",
+        "Name": "桌游「人生」",
+        "Desc": "找到工作、中彩票、甚至宇宙旅行都能实现的有趣桌游。每次游玩都不知道下一步轮盘赌与骰子的结果，简直就是人生啊。"
+    },
+    {
+        "Id": 5996,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SSR",
+        "Quality": 4,
+        "Tags": [
+            "BC",
+            "Bc",
+            "ew"
+        ],
+        "ExpValue": 60,
+        "Craftable": [
+            false,
+            false,
+            false
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_lv2_special",
+        "Name": "清新花束",
+        "Desc": "送给重要之人作纪念的花束，由绿宝石制成。\n清爽的花蕾，让人内心平静。"
+    },
+    {
+        "Id": 5997,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SSR",
+        "Quality": 4,
+        "Tags": [
+            "BC",
+            "Bc",
+            "ew"
+        ],
+        "ExpValue": 60,
+        "Craftable": [
+            false,
+            false,
+            false
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_lv2_package",
+        "Name": "绚丽花束",
+        "Desc": "送给重要之人的花束，由红宝石制成。\n绚丽的红色花瓣，抓住对方的心。"
+    },
+    {
+        "Id": 5998,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SSR",
+        "Quality": 4,
+        "Tags": [
+            "BC",
+            "Bc"
+        ],
+        "ExpValue": 20,
+        "Craftable": [
+            false,
+            false,
+            false
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_ssr_2",
+        "Name": "初音未来的写真卡",
+        "Desc": "在初音未来的基沃托斯演唱会上分发的特制写真卡。演唱会在相当的大盛况中结束，如今写真卡已经成为了只要是初音未来的粉丝就都想拿到的稀有商品。"
+    },
+    {
+        "Id": 5999,
+        "IsReleased": [
+            true,
+            true,
+            true
+        ],
+        "Category": "Favor",
+        "Rarity": "SSR",
+        "Quality": 4,
+        "Tags": [
+            "BC",
+            "Bc"
+        ],
+        "ExpValue": 20,
+        "Craftable": [
+            false,
+            false,
+            false
+        ],
+        "StageDrop": [
+            false,
+            false,
+            false
+        ],
+        "Shop": [
+            false,
+            false,
+            false
+        ],
+        "Icon": "item_icon_favor_ssr_1",
+        "Name": "闪耀花束",
+        "Desc": "送给特别之人作纪念的花束，由水晶制成。\n光照下如万花筒般闪耀。"
+    }
+]
