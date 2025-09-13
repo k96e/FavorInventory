@@ -17,7 +17,7 @@ import json
 YOLO_MODEL_PATH = "best.pt"
 ICON_PATH = "icons/"
 SCHALE_DATA_PATH = "data/"
-CONFIDENCE_THRESHOLD = 0.4
+CONFIDENCE_THRESHOLD = 0.2
 
 DICT_RANK = {
     1:0,2:15,3:45,4:75,5:110,6:145,7:180,8:220,9:260,10:300,11:360,12:450,13:555,
@@ -540,17 +540,17 @@ class InventoryAnalyzerApp(ctk.CTk):
         
         results.sort(key=lambda x: [int(c) if c.isdigit() else c.lower() for c in re.split('([0-9]+)', x[0])])
 
-        for i, (name, quantity) in enumerate(results):
-            icon_file = os.path.join(ICON_PATH, f"{name}.png")
-            name = self._get_item_name_by_icon(name)
+        for i, (original_name, quantity) in enumerate(results):
+            icon_file = os.path.join(ICON_PATH, f"{original_name}.png")
+            display_name = self._get_item_name_by_icon(original_name)
             if os.path.exists(icon_file):
                 try:
                     icon_img = ctk.CTkImage(Image.open(icon_file), size=ICON_SIZE)
-                    item_widget = ctk.CTkLabel(self.results_scroll_frame, image=icon_img, text=name, compound="left", padx=5)
+                    item_widget = ctk.CTkLabel(self.results_scroll_frame, image=icon_img, text=display_name, compound="left", padx=5)
                 except Exception:
-                    item_widget = ctk.CTkLabel(self.results_scroll_frame, text=name)
+                    item_widget = ctk.CTkLabel(self.results_scroll_frame, text=display_name)
             else:
-                item_widget = ctk.CTkLabel(self.results_scroll_frame, text=name)
+                item_widget = ctk.CTkLabel(self.results_scroll_frame, text=display_name)
             
             item_widget.grid(row=i + 1, column=0, padx=5, pady=5, sticky="w")
 
@@ -558,7 +558,7 @@ class InventoryAnalyzerApp(ctk.CTk):
             quantity_entry.insert(0, quantity)
             quantity_entry.grid(row=i + 1, column=1, padx=5, pady=5, sticky="ew")
             
-            quantity_entry.bind("<KeyRelease>", lambda event, item_name=name, entry=quantity_entry: self.on_quantity_edited(item_name, entry))
+            quantity_entry.bind("<KeyRelease>", lambda event, item_name=original_name, entry=quantity_entry: self.on_quantity_edited(item_name, entry))
     
     def on_quantity_edited(self, item_name, quantity_entry):
         new_quantity_str = quantity_entry.get()
@@ -573,6 +573,7 @@ class InventoryAnalyzerApp(ctk.CTk):
         self.recalculate_integrated_results()
 
     def recalculate_integrated_results(self):
+
         merged_data = {}
         for results_list in self.all_analysis_results.values():
             for name, quantity_str in results_list:
@@ -715,7 +716,8 @@ class InventoryAnalyzerApp(ctk.CTk):
             return
         
         timestamp = time.strftime("%Y%m%d_%H%M%S")
-        default_filename = f"inventory_results_{timestamp}.csv"
+        total_exp = self.lbl_total_exp.cget("text").replace("总经验值: ", "").split("  |  ")[0] if self.lbl_total_exp.cget("text") else "0"
+        default_filename = f"inventory_{total_exp}_{timestamp}.csv"
         save_path = filedialog.asksaveasfilename(
             defaultextension=".csv",
             filetypes=[("CSV files", "*.csv")],
